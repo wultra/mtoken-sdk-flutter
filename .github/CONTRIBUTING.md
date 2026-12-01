@@ -116,11 +116,11 @@ flutter test -r expanded integration_test/integration_test.dart # test with expa
 
 ### Release Versioning
 
-The version number is composed of three parts: `major.minor.patch`, e.g. `1.0.0`.
+The version number follows [Semantic Versioning 2.0.0](https://semver.org/) and is composed of three parts: `major.minor.patch`, e.g. `1.0.0`.
 
-- The `major` version is incremented when a milestone is reached, e.g. a platform version is updated or major principle is changed.
-- The `minor` version is incremented when a new feature is added or a significant change is made. Minor changes can be API incompatible, but they should not break existing functionality.
-- The `patch` version is incremented when a bug fix is introduced. No API changes are allowed in patch releases, and they should not break existing functionality or introduce new features.
+- The `major` version is incremented when incompatible (breaking) API changes are introduced.
+- The `minor` version is incremented when new functionality is added in a backwards-compatible manner.
+- The `patch` version is incremented when backwards-compatible bug fixes are introduced.
 
 ### Each release should contain following changes
 
